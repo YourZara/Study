@@ -1,11 +1,12 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digital Logic Paper 4 – 2081 Ashwin</title>
-<meta name="description" content="Digital Logic Paper 4 – 2081 Ashwin — IOE/BE 2nd-semester study materials (GitHub Pages).">
-<link rel="canonical" href="https://yourzara.github.io/Study/2nd%20Sem/DL/PQA%20Claude/paper4.html">
+<meta name="description" content="Digital Logic Paper 4 – 2081 Ashwin — IOE/BE 2nd-semester study materials.">
+<link rel="canonical" href="https://study.myzara.us.ci/2nd%20Sem/DL/PQA%20Claude/paper4.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Digital Logic Paper 4 – 2081 Ashwin">
-<meta property="og:description" content="Digital Logic Paper 4 – 2081 Ashwin — IOE/BE 2nd-semester study materials (GitHub Pages).">
-<meta property="og:url" content="https://yourzara.github.io/Study/2nd%20Sem/DL/PQA%20Claude/paper4.html">
-<meta name="twitter:card" content="summary"><style>:root{color-scheme:light dark;--bg:#fff;--fg:#1b1f23;--mut:#586069;--acc:#0b5cad;--card:#f3f6fa;--bd:#c9d1d9;--ok:#e7f5ea}
+<meta property="og:description" content="Digital Logic Paper 4 – 2081 Ashwin — IOE/BE 2nd-semester study materials.">
+<meta property="og:url" content="https://study.myzara.us.ci/2nd%20Sem/DL/PQA%20Claude/paper4.html">
+<meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://study.myzara.us.ci/assets/og-image.png"><style>:root{color-scheme:light dark;--bg:#fff;--fg:#1b1f23;--mut:#586069;--acc:#0b5cad;--card:#f3f6fa;--bd:#c9d1d9;--ok:#e7f5ea}
 @media(prefers-color-scheme:dark){:root{--bg:#14171a;--fg:#e6e6e6;--mut:#9aa5b1;--acc:#6cb2ff;--card:#1d2227;--bd:#3a424a;--ok:#1b2e21}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Georgia,'Times New Roman',serif}
@@ -114,7 +115,13 @@ y0=70;s+=tx(0,y0+34,N?'AND':'OR')+tx(72,y0+26,'A','end')+tx(72,y0+42,'B','end')+
 y0=140;s+=tx(0,y0+34,N?'OR':'AND')+tx(72,y0+24,'A','end')+LN(76,y0+20,100,y0+20)+LN(100,y0+12,100,y0+28)+LN(100,y0+12,120,y0+12)+LN(100,y0+28,120,y0+28)+G(120,y0)+tx(72,y0+74,'B','end')+LN(76,y0+70,100,y0+70)+LN(100,y0+62,100,y0+78)+LN(100,y0+62,120,y0+62)+LN(100,y0+78,120,y0+78)+G(120,y0+50)
 +LN(170,y0+20,190,y0+20)+LN(190,y0+20,190,y0+37)+LN(190,y0+37,210,y0+37)+LN(170,y0+70,190,y0+70)+LN(190,y0+70,190,y0+53)+LN(190,y0+53,210,y0+53)+G(210,y0+25)+LN(260,y0+45,320,y0+45)+tx(324,y0+49,N?'A+B':'AB')+tx(176,y0+14,"A'")+tx(176,y0+64,"B'");
 svg(id,400,235,s)}
-</script></head><body><main><nav><a href="index.html">Index</a><a href="paper1.html">Paper 1 · 2083 Baishakh</a><a href="paper2.html">Paper 2 · 2082 Bhadra</a><a href="paper3.html">Paper 3 · 2082 Baishakh</a><a href="paper4.html" style="background:var(--acc);color:#fff">Paper 4 · 2081 Ashwin</a></nav><header class="h"><h1>Digital Logic (EX 152) – Model Answers · Paper 4</h1><div class="sub">Tribhuvan University, IOE · BE (BEI, BCT) · Year I / Part II · Regular (New Course – 2080 Batch) · 2081 Ashwin · Full Marks 60 · Pass 24 · 3 hrs</div></header><section class="q"><h2>1. Merits and demerits of digital signal over analog signal <span class="m">[2]</span></h2>
+</script>  <meta property="og:image" content="https://study.myzara.us.ci/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="IOE 2nd semester notes">
+  <link rel="icon" href="/assets/icon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/icon-180.png">
+</head><body><main><nav><a href="index.html">Index</a><a href="paper1.html">Paper 1 · 2083 Baishakh</a><a href="paper2.html">Paper 2 · 2082 Bhadra</a><a href="paper3.html">Paper 3 · 2082 Baishakh</a><a href="paper4.html" style="background:var(--acc);color:#fff">Paper 4 · 2081 Ashwin</a></nav><header class="h"><h1>Digital Logic (EX 152) – Model Answers · Paper 4</h1><div class="sub">Tribhuvan University, IOE · BE (BEI, BCT) · Year I / Part II · Regular (New Course – 2080 Batch) · 2081 Ashwin · Full Marks 60 · Pass 24 · 3 hrs</div></header><section class="q"><h2>1. Merits and demerits of digital signal over analog signal <span class="m">[2]</span></h2>
 <table class="t"><tr><th>Merits of digital signals</th><th>Demerits of digital signals</th></tr>
 <tr><td>Immune to noise; signal can be regenerated without loss</td><td>Needs A/D and D/C conversion for real-world (analog) signals</td></tr>
 <tr><td>Easy to store, copy and process (memory, computers)</td><td>Quantization error; information lost between sample instants</td></tr>

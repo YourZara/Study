@@ -4,7 +4,7 @@ IOE · BE Year I / Part II — C++ OOP study notes imported from [Jagdish-Sah/OO
 
 **Start here:** open [`index.html`](index.html)
 
-**Live (GitHub Pages):** [yourzara.github.io/Study/2nd Sem/OOP/](https://yourzara.github.io/Study/2nd%20Sem/OOP/index.html)
+**Live (GitHub Pages):** [study.myzara.us.ci/2nd Sem/OOP/](https://study.myzara.us.ci/2nd%20Sem/OOP/)
 
 ## Files
 

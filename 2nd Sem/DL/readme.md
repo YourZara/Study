@@ -2,8 +2,8 @@
 
 Personal revision hub for **Tribhuvan University · IOE · BE (BEI / BCT) · Year I / Part II**.
 
-**Live site (GitHub Pages):** [yourzara.github.io/Study](https://yourzara.github.io/Study/)  
-**This hub:** […/2nd Sem/DL/index.html](https://yourzara.github.io/Study/2nd%20Sem/DL/index.html)
+**Live site (GitHub Pages):** [study.myzara.us.ci](https://study.myzara.us.ci/)  
+**This hub:** […/2nd Sem/DL/index.html](https://study.myzara.us.ci/2nd%20Sem/DL/)
 
 **Start here:** open [`index.html`](index.html) locally, or use [`link.html`](link.html) for the full file list.
 

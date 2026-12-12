@@ -7,7 +7,7 @@ IOE · BE Year I / Part II — circuit theory + electric machines study guide.
 
 **Start here:** open [`index.html`](index.html)
 
-**Live (GitHub Pages):** [yourzara.github.io/Study/2nd Sem/ECM/](https://yourzara.github.io/Study/2nd%20Sem/ECM/index.html)
+**Live (GitHub Pages):** [study.myzara.us.ci/2nd Sem/ECM/](https://study.myzara.us.ci/2nd%20Sem/ECM/)
 
 ## Files
 
